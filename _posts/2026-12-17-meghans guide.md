@@ -36,12 +36,29 @@ Keep going down college avenue and you'll get to Rockridge!
 
 ## Piedmont Street (Oakland)
 - Ebiko - very good grab and go sushi
-- Twin Flame - hamburg steak meal 
+- Twin Flame - hamburg steak meal
+- Mon Superette - grab and go vietnamese
+
+## Solano (Abany)
+- Cafe Raj
+- Yonsei Handrolls
+- Jaunita and Maude
+- Dewey's Cashew Creamery
+- Lavender Bakery
+
+## Valencia Street (SF)
+- Dandelion chocolate
+- Bernal Cutlery - aesthetic kitchenware
+- Pirate Supply Store
+- Open Editions - artsy shopping 
 
 ## My favorite restaurants ranked
 - Uqbar, california mediterranean
 - Fava, mediterranean flavors-opened by former chez panisse chefs
 - Joodooboo, korean banchan
 - Cholita Linda, latin american
+- Rose La Moon, Thai
+- Good to Eat, modern taiwanese
+- Jungdon Katsu, best katsu I've had
 - Acme bread, enough said
 
