@@ -56,7 +56,7 @@ Keep going down college avenue and you'll get to Rockridge!
 - Open Editions - artsy shopping 
 
 ## My favorite restaurants ranked
-- Uqbar, california mediterranean
+- Uqbar, california mediterranean. order the wild mushroom soup and tofu sandwich. the uqbar breakfast is also magical
 - Fava, mediterranean flavors-opened by former chez panisse chefs
 - Joodooboo, korean banchan
 - Cholita Linda, latin american
