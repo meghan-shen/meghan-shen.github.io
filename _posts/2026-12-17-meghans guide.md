@@ -33,6 +33,9 @@ Keep going down college avenue and you'll get to Rockridge!
 - Fava - great food, only open for lunch
 - Cheeseboard pizza - get the green sauce
 - Refill station - one of my fave stores
+- Farmhouse Thai kitchen
+- Gregoire for nice sandwiches
+- Chez Panisse and NOW Bar Panisse
 
 ## Piedmont Street (Oakland)
 - Ebiko - very good grab and go sushi
